@@ -1,0 +1,22 @@
+# Private material and local work products
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+*.kubeconfig
+*.docx
+*.mp4
+*.wav
+*.zip
+__pycache__/
+.venv/
+.vscode/
+raw/
+private/
+02 Original Screenshots/
+03 Archive/
+PROJECT_CONTEXT.md
+AGENTS.md
